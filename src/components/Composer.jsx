@@ -494,6 +494,11 @@ export default function Composer({
 
           <input
             ref={inputRef}
+            type="search"
+            autoComplete="off"
+            autoCorrect="off"
+            autoCapitalize="sentences"
+            enterKeyHint="send"
             value={text}
             onChange={handleChange}
             placeholder={

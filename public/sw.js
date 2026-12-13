@@ -1,5 +1,5 @@
-const CACHE = 'chatwave-v5'
-const SHELL = ['/', '/index.html', '/logo.jpg', '/icons/icon-192.png', '/icons/icon-512.png']
+const CACHE = 'chatwave-v6'
+const SHELL = ['/', '/index.html', '/logo.jpg', '/ai-avtar.png', '/icons/icon-192.png', '/icons/icon-512.png']
 
 self.addEventListener('install', (event) => {
   event.waitUntil(

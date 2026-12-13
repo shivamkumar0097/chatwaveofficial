@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react'
 import { createPortal } from 'react-dom'
-import { Send, Sparkles, ThumbsDown, ThumbsUp, X } from 'lucide-react'
+import { Send, ThumbsDown, ThumbsUp, X } from 'lucide-react'
 import AIRichText from './AIRichText'
 
 const SCREEN_LABELS = {
@@ -777,9 +777,11 @@ export default function HelpAIModal({ onClose, screen, detail }) {
         aria-label="ChatWave AI help"
       >
         <div className="flex items-center gap-2.5 border-b border-white/[0.07] px-4 py-3.5">
-          <span className="grid h-9 w-9 place-items-center rounded-xl bg-wa-green/15 text-wa-green">
-            <Sparkles size={18} />
-          </span>
+          <img
+            src="/ai-avtar.png"
+            alt="ChatWave AI"
+            className="h-9 w-9 shrink-0 rounded-xl object-cover"
+          />
           <div className="min-w-0 flex-1">
             <h3 className="text-[14px] font-semibold tracking-tight">ChatWave AI</h3>
             <p className="flex items-center gap-1.5 text-[10.5px] text-wa-muted">

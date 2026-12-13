@@ -1,5 +1,5 @@
 ﻿import { useEffect, useRef, useState } from 'react'
-import { Check, Forward as ForwardIcon, ImagePlus, Loader2, Send, Sparkles, X } from 'lucide-react'
+import { Check, Forward as ForwardIcon, ImagePlus, Loader2, Send, X } from 'lucide-react'
 import { AuthProvider, useAuth } from '@/context/AuthContext'
 import { useChats } from '@/hooks/useChats'
 import { useDesktopNotifications } from '@/hooks/useDesktopNotifications'
@@ -866,7 +866,7 @@ function ChatApp() {
           aria-label="ChatWave AI help"
           title="Ask ChatWave AI"
         >
-          <Sparkles size={20} />
+          <img src="/ai-avtar.png" alt="ChatWave AI" className="h-full w-full rounded-full object-cover" />
         </button>
       )}
       {!helpOpen && (
@@ -877,7 +877,7 @@ function ChatApp() {
           aria-label="ChatWave AI help"
           title="Ask ChatWave AI"
         >
-          <Sparkles size={19} />
+          <img src="/ai-avtar.png" alt="ChatWave AI" className="h-full w-full rounded-2xl object-cover" />
         </button>
       )}
       {helpOpen && (

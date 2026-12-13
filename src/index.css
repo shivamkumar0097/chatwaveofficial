@@ -531,6 +531,19 @@ body {
 [class~='text-[26px]'] { font-size: 27px; }
 [class~='text-[30px]'] { font-size: 31px; }
 
+input[type='search'] {
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+input[type='search']::-webkit-search-decoration,
+input[type='search']::-webkit-search-cancel-button,
+input[type='search']::-webkit-search-results-button,
+input[type='search']::-webkit-search-results-decoration {
+  -webkit-appearance: none;
+  display: none;
+}
+
 .text-xs { font-size: 13px; }
 .text-sm { font-size: 15px; }
 .text-base { font-size: 16.5px; }
