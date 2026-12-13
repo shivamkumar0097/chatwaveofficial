@@ -10,6 +10,7 @@
   "orientation": "portrait",
   "background_color": "#07080f",
   "theme_color": "#07080f",
+  "color_scheme": "dark",
   "icons": [
     {
       "src": "/icons/icon-192.png",
